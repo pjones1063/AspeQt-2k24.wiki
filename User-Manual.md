@@ -248,6 +248,15 @@ After making sure that you installed and configured AspeQt correctly,
 you can start using it with your Atari. If you used similar software
 before, it should be fairly straight forward.
 
+
+## AspeQt 2K21 Cartridge
+
+The AspeQt 8bit Cartridge can be run from most Atari cart emulators  
+(UnoCart, Ultimate cart, etc.)  All AspeQt disk functions can be done
+using the cartridge. Two versions of the cart (Boot disk and 
+Non-boot disk) are available. 
+
+
 ##### Disk images
 
 Instead of using real disks, AspeQt uses disk images. These are regular
@@ -459,15 +468,6 @@ hopefully the number of the compatibility problems will decrease with
 future versions of AspeQt.
 
 
-##### AspeQt 2K21 Cartridge
-
-The AspeQt 8bit Cartridge can be run from any Atari cart emulator - 
-UnoCart, ultimate cart, etc.  Most AspeQt functions can be done
-from using the cartridge. Two versions of the cart (Boot disk and 
-Non-boot disk) are available. 
-
-
-
 ##### Cassette images
 
 AspeQt can playback cassette images in .cas format. These are PC files
@@ -564,33 +564,6 @@ argument:\
  
  "C:\\Program Files\\AspeQt\\AspeQt.exe"  C:\\Program
 Files\\AspeQt\\session.AspeQt
-
-##### AspeQt client software for the Atari *(RCL)*
-
-Maintainer's note: The following portion of the user manual pertains to
-the old AspeCL software. This documentation is out of date now that
-AspeCL has been replaced with RCL written by FlashJazzCat. Nevertheless,
-it will remain here until a suitable replacement is written because the
-reference may still be useful.\
-
-AspeQt also implements a client server device *(\$46)* which
-communicates with the client module AspeCL that runs on the Atari
-computer. AspeCL is a general purpose client module and incorporates the
-following functionalities:
-
--   Downloading the Date/Time from the PC and setting it on the Atari
-    computer *(SpartaDos v2.5 and up only)*
--   Turning the Date/Time line ON or OFF on the Atari computer
-    *(SpartaDos v2.5 and up only)*
--   Remotely Swapping AspeQt mounted disk images.
--   Remotely Unmounting AspeQt mounted disk images. A single image or
-    ALL images at once.
--   Remotely Mounting an existing disk image. Image must reside in the
-    "Last Folder Image Directory" of AspeQt
--   Remotely creating and mounting a new disk image in AspeQt in Single,
-    Enhanced, DD, DSDD and Harddisk formats. The new disk image will
-    reside in the "Last Folder Image Directory"
--   Remotely toggling auto-save feature of a mounted disk image
 
 
 The Disk Image can be created in the following capacities:
