@@ -458,6 +458,16 @@ programs that you won’t be able to run with the executable booter but
 hopefully the number of the compatibility problems will decrease with
 future versions of AspeQt.
 
+
+##### AspeQt 2K21 Cartridge
+
+The AspeQt 8bit Cartridge can be run from any Atari cart emulator - 
+UnoCart, ultimate cart, etc.  Most AspeQt functions can be done
+from using the cartridge. Two versions of the cart (Boot disk and 
+Non-boot disk) are available. 
+
+
+
 ##### Cassette images
 
 AspeQt can playback cassette images in .cas format. These are PC files
@@ -551,7 +561,7 @@ To launch a session, create a shortcut *(Windows)* or a link
 argument:\
 \
  An example of a shortcut for Windows would be:\
-\
+ 
  "C:\\Program Files\\AspeQt\\AspeQt.exe"  C:\\Program
 Files\\AspeQt\\session.AspeQt
 
@@ -597,7 +607,7 @@ harddisk .atr image with the name myhd\
 \
  And here's an example of invoking AspeCL with multiple command line
 switches:\
-\
+ 
  ASPECL TF DS18 DMBASICXE.ATR =\> will set the date/time and turn TD
 line OFF, will swap disks 1-8, and will mount basicxe.atr disk image to
 the first available disk slot, returning back the slot number to Atari.
@@ -614,6 +624,7 @@ dependent feature as it requires specific Date/Time drivers from the
 DOS. Other functionality like mounting/unmounting/swapping disk or
 folder images are DOS independent and therefore are available under
 different DOSes.
+
 
 ##### Apetime
 
