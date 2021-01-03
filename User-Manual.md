@@ -122,7 +122,7 @@ $ make
 
 $ ./AspeQt
 
-### NOTE: If you installed Raspbian Lite onto your Micro-SD card you will probably get an error saying "unable to open x display", you will likely need to run the following commands to load ldxe, x11 & lightdm:
+##### NOTE: If you installed Raspbian Lite onto your Micro-SD card you will probably get an error saying "unable to open x display", you will likely need to run the following commands to load ldxe, x11 & lightdm:
 
 $ sudo apt-get install lxde lxde-core lxterminal lxappearance (answer Y for y/n question... this takes a loooong time to install)
 
@@ -252,9 +252,16 @@ before, it should be fairly straight forward.
 ## AspeQt 2K21 Cartridge
 
 The AspeQt 8bit Cartridge can be run from most Atari cart emulators (UnoCart, Ultimate cart, etc.)  
-All AspeQt disk functions can be done
-using the cartridge. Two versions of the cart (Boot disk and 
-Non-boot disk) are available. 
+All AspeQt disk and most printer functions can be done using the cartridge. 
+
+Two versions of the cart are available:
+
+#####  MenuCart_BOOT_2K21.car - Boot D1: on power up 
+
+##### MenuCart_NoneBOOT_2K21.car - No Disk boot on power up
+
+
+ 
 
 
 ## Disk images
