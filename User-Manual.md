@@ -68,7 +68,11 @@ Installation
 
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
- - Very simple - Just unzip the folders are select the AspeQt 32 or 64 bit exe application.   
+    - Very simple - Download  Windows or MacOS.
+   
+    - Unzip and run the AspeQt 32 or 64 bit exe application on Windows.   
+ 
+    - Unzip and mount the AspeQT image  on MacOS  
 
 
 ## Ubuntu/Debian installation instructions:
