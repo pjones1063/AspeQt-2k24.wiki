@@ -458,30 +458,6 @@ programs that you won’t be able to run with the executable booter but
 hopefully the number of the compatibility problems will decrease with
 future versions of AspeQt.
 
-##### Image explorer
-
-**Warning:** *This feature is constantly under development and may
-change with each release, so use it with caution.*
-
-As mentioned above, AspeQt uses disk images instead of real disks. These
-images may contain Atari files and it’s not always easy to extract them
-from an image or to add a file into an image. By clicking the ‘Image
-properties’ tool button or by using the context menu, you can explore
-the files in a mounted disk image.
-
-There are various file systems (ways of putting files in a disk) used by
-Atari. AspeQt supports the most common one, the Atari Dos file system
-(including the most used variants, like Dos 2.5 and MyDos) fully,
-including MyDos style subdirectories. It also has read-only support for
-SpartaDos file system. Other file systems (like Dos 3.0) are not
-supported at the moment.
-
-By using the tool bar buttons in the image explorer, you can drag and
-drop, extract, add, delete Atari files with optional text conversion.
-You can also drag and drop files between different images and rename
-files by pressing F2 after selecting the name or extension of a file.
-You can print a directory of files by clicking on the printer button.
-
 ##### Cassette images
 
 AspeQt can playback cassette images in .cas format. These are PC files
@@ -605,86 +581,7 @@ following functionalities:
     Enhanced, DD, DSDD and Harddisk formats. The new disk image will
     reside in the "Last Folder Image Directory"
 -   Remotely toggling auto-save feature of a mounted disk image
--   AspeCL keeps you updated with a plenty of on-screen
-    status/info/error messages, when and If this verbosity is a concern
-    *(i.e. the screen must be left undisturbed)*, you can run it with
-    I/O redirection, sending the screen output to the NULL device *(or
-    to another actual device like a printer or a disk file)*,
-    effectively eliminating screen interaction but still being able to
-    keep a log of AspeCL activities.\
-    \
-     For example:\
-    \
-     ASPECL  DMGAMES01.ATR \>\>NULL \
-    \
-     will mount the image file GAMES01.ATR to the first available disk
-    slot without any info/error messages displayed on the screen. The
-    disk slot number used for mounting the image file will not be
-    displayed back either.\
-    \
-     Similarly:\
-    \
-     ASPECL DMGAMES01.ATR \>\>PRN:\
-    \
-     will mount the image file GAMES01.ATR to the first available disk
-    slot and will log all info/error messages to the printer.
 
-ASPECL  TS | TO | TF | DA | DS | DU | DM | DN\
-\
- TS =\> Set Date/Time on Atari\
-\
- TO =\> Set Date/Time on Atari and turn TD Line ON\
-\
- TF =\> Set Date/Time on Atari and turn TD Line OFF
-
-DA[d/\*] =\> Toggle Auto-Commit ON or OFF on a given disk *(d) (where d
-is 1 to 9 and J to O, following SDX naming conventions) or on all (\*)
-disks*. Toggling auto-commit switch to ON will commit all pending
-changes to the affected disk image and all future changes will be
-comitted automatically. If the toggle is set ON on a newly created and
-mounted disk image *(mounted locally by AspeQt),* operator intervention
-will be required from the *AspeQt* side to assign a permanent file name
-to the image file before it's saved to PC hard disk.
-
-DS[dd] =\> Swap disks, where dd represents the drive numbers to be
-swapped *(i.e DS1J will swap disks 1 and 10)*
-
-DU[d/\*] =\> Unmount disk(s). Will either unmount a single disk [d], or
-all disks[\*]. Unmount will not unmount disksnthat have changes until
-the changes are commited. Disks set to "auto-commit" in AspeQt will be
-unmounted immediately as the changes to these images are commited
-automatically as they occur. So if there are pending changes for a disk
-when you want to unmount it remotely, first issue a DA remote command to
-the same disk to toggle auto-commit. Once auto-commit is toggled ON any
-pending changes will be commited to disk. You can then issue the DU
-command to unmount that disk remotely.
-
-DM[fname.ext] =\> Mount an existing disk image command will mount a
-supported disk image file *(.atr, .atx, etc)* into the first available
-disk slot. Command will return the used disk slot number to the Atari.
-It is important to note that AspeQt needs to know where the disk image
-file resides on PC. AspeQt will look for the disk image file in the
-"Last Folder Image Directory". A Folder Image is a window into one of
-the PC directories where your Atari files may reside. This Folder Image
-does not need to be currently mounted to AspeQt but must have been
-mounted at least once before so that AspeQt knows the name of this
-directory. If a Folder Image has never been mounted, AspeQt will display
-an error message indicating that it does not know where to find the
-remotely requested disk image file.
-
-DN[fname.ext].[1/2/3/4/5/6] =\> Create and mount a new disk image. Will
-create a new disk image with the given name, and mount it. The disk
-image will be created in the "Last Folder Image Directory" used by
-AspeQt and be mounted on the first available disk slot. Command will
-return the used slot number to the Atari. It is important to note that
-AspeQt needs to know where the disk image file will reside on PC. AspeQt
-will save the disk image file in the "Last Folder Image Directory". A
-Folder Image is a window into one of the PC directories where your Atari
-files may reside. This Folder Image does not need to be currently
-mounted to AspeQt but must have been mounted at least once before so
-that AspeQt knows the name of this directory. If a Folder Image has
-never been mounted, AspeQt will display an error message indicating that
-it does not know where to save the remotely created disk image file.
 
 The Disk Image can be created in the following capacities:
 
