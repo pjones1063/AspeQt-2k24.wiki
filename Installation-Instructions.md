@@ -1,6 +1,6 @@
 
 
-# Ubuntu/Debian installation instructions:
+## Ubuntu/Debian installation instructions:
 
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
@@ -12,7 +12,7 @@ $ sudo apt install ./AspeQt-2K21-Ubuntu.deb
 
 $ AspeQt
 
-# Raspberry Pi installation instructions:
+## Raspberry Pi installation instructions:
 
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
