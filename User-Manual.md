@@ -257,7 +257,7 @@ using the cartridge. Two versions of the cart (Boot disk and
 Non-boot disk) are available. 
 
 
-##### Disk images
+## Disk images
 
 Instead of using real disks, AspeQt uses disk images. These are regular
 files that contain an image of an Atari disk. There are several formats,
