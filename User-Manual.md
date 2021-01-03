@@ -251,8 +251,8 @@ before, it should be fairly straight forward.
 
 ## AspeQt 2K21 Cartridge
 
-The AspeQt 8bit Cartridge can be run from most Atari cart emulators  
-(UnoCart, Ultimate cart, etc.)  All AspeQt disk functions can be done
+The AspeQt 8bit Cartridge can be run from most Atari cart emulators (UnoCart, Ultimate cart, etc.)  
+All AspeQt disk functions can be done
 using the cartridge. Two versions of the cart (Boot disk and 
 Non-boot disk) are available. 
 
