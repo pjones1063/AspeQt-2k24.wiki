@@ -2,22 +2,18 @@ AspeQt-2K21 User Manual\
 Release 13L 
 ========================
 
-[Introduction](#intro) | [System
-Requirements](#system) | [Installation](#install) | [Configuration](#config) | [Usage](#usage)
-
-* * * * *
 
 Introduction
 ------------
 
 AspeQt is a cross-platform, free and open source Atari 8-bit serial
-peripheral emulator.\
+peripheral emulator.
 
 
 AspeQt emulates various Atari 8-bit peripherals like disk drives and
 printers via a SIO2PC cable. If you are familiar with software like
 SIO2PC, APE, Atari810, AtariSlO, AspeQt, etc., you probably won’t have
-any problems getting used to AspeQt.\
+any problems getting used to AspeQt.
  
 -   Cross-platform GUI with drag and drop support
 -   15 emulated disk drives with support for 512 bytes per sector disk
@@ -33,7 +29,7 @@ any problems getting used to AspeQt.\
 -   ability to save and restore AspeQt sessions with its UI settings.
 -   Normal and mini UI modes
 
-[Up](#home)
+ 
 
 * * * * *
 
@@ -44,7 +40,7 @@ AspeQt currently runs under Windows, Linux and Mac OS X. Other Unix-like
 operating systems shouldn’t require too much effort. The absolute
 minimums aren’t easy to tell but a modern Linux distribution with Qt 5
 libraries or a Windows 10 is recommended.\
-\
+ 
 In order to do anything useful with AspeQt, you will need an Atari
 8-bit computer and a SIO2PC cable. SIO2PC cable is an interface that
 connects the Atari’s serial bus to the PC’s serial port. Since many
@@ -56,9 +52,7 @@ please note that the “AtariMax SIO2PC Universal Interface USB Edition”
 is not officially supported as it uses proprietary USB device drivers.
 
 You don’t need any real Atari disk drives or printers to use AspeQt.
-
-[Up](#home)
-
+ 
 * * * * *
 
 Installation
@@ -68,11 +62,12 @@ Installation
 
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
-    - Very simple - Download  Windows or MacOS.
+
+Very simple - Download  Windows or MacOS.
    
-    - Unzip and run the AspeQt 32 or 64 bit exe application on Windows.   
+Unzip and run the AspeQt 32 or 64 bit exe application on Windows.   
  
-    - Unzip and mount the AspeQT image  on MacOS  
+Unzip and mount the AspeQT image  on MacOS  
 
 
 ## Ubuntu/Debian installation instructions:
@@ -148,8 +143,7 @@ $ sudo apt-get install xterm
 
 $ startx (Opens X window)
 
-[Up](#home)
-
+ 
 * * * * *
 
 Configuration
