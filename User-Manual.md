@@ -1,5 +1,3 @@
-AspeQt-13L User Manual
-
 AspeQt-2K21 User Manual\
 Release 13L 
 ========================
