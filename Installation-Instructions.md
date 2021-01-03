@@ -1,4 +1,4 @@
-## Windows *MacOS installation instructions:
+## Windows and MacOS installation instructions:
 
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
