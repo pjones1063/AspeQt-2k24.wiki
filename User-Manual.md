@@ -51,7 +51,7 @@ interface *(instead of serial)*, If you opt for the latter however,
 please note that the “AtariMax SIO2PC Universal Interface USB Edition”
 is not officially supported as it uses proprietary USB device drivers.
 
-### "Do It Yourself" SIO2PC build instructions: USIO2PC_Build_Instructions.pdf  
+#### "Do It Yourself" SIO2PC build instructions: USIO2PC_Build_Instructions.pdf  
 
 You don’t need any real Atari disk drives or printers to use AspeQt.
  
