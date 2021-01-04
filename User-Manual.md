@@ -15,10 +15,11 @@ SIO2PC, APE, Atari810, AtariSlO, AspeQt, etc., you probably won’t have
 any problems getting used to AspeQt.
  
 -   Cross-platform GUI with drag and drop support
+-   Atari Cartridge images to control disk and printer functions
 -   15 emulated disk drives with support for 512 bytes per sector disk
     images
 -   High speed operation up to 6 times faster than the normal speed
-    *(With compatible Atari OS / DOS)*
+    *(With compatible Atari OS / DOS)
 -   Ability to use PC folders as emulated disks
 -   Disk image explorer for viewing and modifying disk image contents
 -   Ability to run Atari executables directly without using disc images
@@ -38,7 +39,7 @@ System Requirements
 AspeQt currently runs under Windows, Linux and Mac OS X. Other Unix-like
 operating systems shouldn’t require too much effort. The absolute
 minimums aren’t easy to tell but a modern Linux distribution with Qt 5
-libraries or a Windows 10 is recommended.\
+libraries.  
  
 In order to do anything useful with AspeQt, you will need an Atari
 8-bit computer and a SIO2PC cable. SIO2PC cable is an interface that
@@ -49,6 +50,8 @@ successfully, others may not work as intended)* or a SIO2PC USB
 interface *(instead of serial)*, If you opt for the latter however,
 please note that the “AtariMax SIO2PC Universal Interface USB Edition”
 is not officially supported as it uses proprietary USB device drivers.
+
+# "Do It Yourself" SIO2PC build instructions: USIO2PC_Build_Instructions.pdf  
 
 You don’t need any real Atari disk drives or printers to use AspeQt.
  
@@ -173,7 +176,7 @@ method tells AspeQt which one of the RS-232 pins is connected to Atari’s
 command line. There are 3 supported methods: RI, DSR, CTS and NONE.
 Check your SIO2PC interface’s documentation to learn which one of them
 is used for your cable. Note that NONE *(no handshaking)* is highly
-experimental and not recommanded for day-to-day use, in this mode AspeQt
+experimental and not recommended for day-to-day use, in this mode AspeQt
 will ignore Atari's command line (SIO7) and will monitor the COM port's
 RXD (Atari SIO5) line instead. No handshaking mode was included to
 experiment with wireless (bluetooth) serial interfaces.
@@ -201,7 +204,7 @@ baudRate = clock/ (2\*(divisor+7))
 
 Where dock is \~1,773,447 for PAL, and \~1,789,772 for NTSC, however,
 it’s not always possible to reach nominal speeds. So, 1x is divisor 40,
-2x is divisor 16 and 3x is divisor 8. Divisor 0 is \~126kbits/secondn
+2x is divisor 16 and 3x is divisor 8. Divisor 0 is \~126kbits/second
 and that means approximately 6x.
 
 Please note that very few OS/DOS will be able to function with such high
@@ -263,7 +266,10 @@ Two versions of the cart are available:
 
 ##### MenuCart_NoneBOOT_2K21.car - No Disk boot on power up
 
+Cartridge directory path can is set in:
+   Tools -> Options -> Emulation -> "RCL Client local path"
 
+This is used to list atr/atx/exe files from the cartridge - Option "B - list host images" 
  
 
 
@@ -272,9 +278,7 @@ Two versions of the cart are available:
 Instead of using real disks, AspeQt uses disk images. These are regular
 files that contain an image of an Atari disk. There are several formats,
 the most common being the .atr format, currently AspeQt only supports
-.atr, .xfd, atx *(still in development),* and .pro  formats. Future
-releases may provide support for .scp, .dcm, .di and gzipped (.atz.
-atr.gz, .xfz and .xfd.gz) formats.
+.atr, .xfd, atx, and .pro  formats. 
 
 AspeQt emulates 15 disk drives. You have one slot for each of them,
 labeled D1 through  DO *(letter O)*. D9 through DO are only supported by
@@ -285,10 +289,10 @@ WINDOW menu items. \
  
   + To hide/show drives D9 through DO, use menu item Disk/Hide drives
 D9-DO *(CTRL+H)*,\
-\
+
   + To toggle AspeQt mini mode use menu item Window/Toggle Mini Mode
 *(CTRL+M)*,in mini mode AspeQt shows only the first drive slot,\
-\
+
   + To toggle shade mode in mini mode use menu item Window*/*Toggle
 shade mode *(CTRL+S)*, in shade mode AspeQt shows a semi-transparent
 window which does not completely block the view of underlying UI
@@ -296,7 +300,8 @@ objects,\
 
  Note that all drives are actually available for use with your Atari in
 all AspeQt display modes whether they are visible or not.\
-\
+
+
  You can mount a disk image to an empty drive slot by
 
 -   Dragging and dropping a file to the desired slot
@@ -320,6 +325,7 @@ operations like saving the disk image, enabling write protection for the
 image, reverting the image to its last saved state, ejecting
 (unmounting) the image, creating a new image and so on. You can also
 swap images using drag and drop.
+
 
 ##### Folder Images
 
@@ -377,7 +383,8 @@ breach of your rights please contact [The 13th
 Leader](https://13leader.net). We respect the rights of copyright
 holders and won't distribute copyrighted work without the rights
 holder's consent.\
-\
+
+
  The following DOSes can be booted from a Folder Image:
 
 -   **Atari DOS 2.5** AspeQt Folder images are fully compatible with
@@ -405,7 +412,7 @@ holder's consent.\
     conflict with the high-speed OS on the Atari, so checking this
     option and booting and running MyPicoDOS in normal speed will solve
     this problem.\
-    \
+     
      AspeQt will also automatically generate a *piconame.txt* file
     during the Folder Image boot process. So if you have game files with
     long file names they will be displayed with their full names when
@@ -413,8 +420,8 @@ holder's consent.\
     created/updated when you boot, so if you add more game files to your
     PC folder during your MyPicoDOS session they will not show with long
     names until you reboot.\
-    \
-     Boot files folder for MyPicoDOS is ***\$bootpic***. it is not
+     
+    Boot files folder for MyPicoDOS is ***\$bootpic***. it is not
     recommended to modify this folder, unlike AtariDOS and MyDOS there
     are no customizations you can make for MyPicoDOS.
 -   **SpartaDOS 3.2G** SpartaDOS is not compatible with AtariDOS. Its
@@ -525,7 +532,7 @@ as Atari SIO is very time critical and can fail if the requests are not
 serviced in a timely fashion. Experiment with the multi-session
 capability and verify that it can be run reliably before you put it on
 serious use.\
-\
+
  The following parameters can be configured for individual sessions
 *(stored in each session file)*
 
@@ -599,7 +606,7 @@ the first available disk slot, returning back the slot number to Atari.
 
 AspeCL is currently a command line based client which is fully
 compatible with and runs only under SpartaDos *(v2.5 and up)* and
-SpartaDos X versions. A seperate menu driven client for menu based DOS
+SpartaDos X versions. A separate menu driven client for menu based DOS
 *(like AtariDOS and MyDos versions)* will be available in the future.
 Some of the functionality in AspeCL also depend on the underlying DOSes
 capabilities. For example setting the Date/Time from the PC is a DOS
