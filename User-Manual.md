@@ -266,10 +266,11 @@ Two versions of the cart are available:
 
 ##### MenuCart_NoneBOOT_2K21.car - No Disk boot on power up
 
-Cartridge directory path can is set in:
+Cartridge directory path set in:
+
    Tools -> Options -> Emulation -> "RCL Client local path"
 
-This is used to list atr/atx/exe files from the cartridge - Option "B - list host images" 
+  - used to list atr/atx/exe files from the cartridge - Option "B - List Host Images" 
  
 
 
