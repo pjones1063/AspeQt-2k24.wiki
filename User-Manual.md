@@ -270,7 +270,7 @@ Cartridge directory path set in:
 
    Tools -> Options -> Emulation -> "RCL Client local path"
 
-  - used to list atr/atx/exe files from the cartridge - Option "B - List Host Images" 
+  - used to list atr/atx/pro/exe files from the cartridge - Option "B - List Host Images" 
  
 
 
