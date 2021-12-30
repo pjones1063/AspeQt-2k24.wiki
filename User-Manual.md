@@ -71,6 +71,8 @@ Unzip and run the AspeQt 32 or 64 bit exe application on Windows.
  
 Unzip and mount the AspeQT image  on MacOS  
 
+Allow AspeQT to run in MacOS Settings > Security and Privacy > Allow Apps Downloaded From
+
 
 ## Ubuntu/Debian installation instructions:
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
@@ -80,6 +82,10 @@ $ sudo apt update
 $ sudo apt upgrade
 
 $ sudo apt install ./AspeQt-2K21-Ubuntu.deb
+
+$ sudo usermod -a -G dailout (username)
+
+reboot for usermod
 
 $ AspeQt
 
@@ -92,9 +98,15 @@ $ sudo apt upgrade
 
 $ sudo apt install ./AspeQt-2K21-RasPI3B_Raspbian.deb
 
+$ sudo usermod -a -G dailout (username)
+
+reboot for usermod
+
 $ AspeQt
 
-## Raspberry Pi or other Debian based Linux build instructions:
+
+## Other Debian based Linux build instructions:
+
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
 2- Download AspeQt source zip file.
