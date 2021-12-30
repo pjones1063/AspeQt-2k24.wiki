@@ -11,7 +11,7 @@
    Allow AspeQT to run in MacOS Settings > Security and Privacy > Allow Apps Downloaded From
 
 
-##. Ubuntu/Raspberry Pi installation instructions:
+## Ubuntu/Raspberry Pi installation instructions:
 
 1- Build a SIO2PC cable outlined in SIO2PC_Build_Instructions.pdf
 
